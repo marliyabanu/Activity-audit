@@ -67,8 +67,8 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 **Security purpose:** Versioning helps recover previous versions of objects after accidental deletion or modification.
 
 **Screenshot: Bucket Versioning.**
+<img width="1535" height="780" alt="image" src="https://github.com/user-attachments/assets/6ae729c4-e2d0-450d-b861-abe5c53bb9a5" />
 
-<img width="749" height="310" alt="Bucket Versioning" src="https://github.com/user-attachments/assets/2c859c03-5216-4077-93ab-fefbd8457359" />
 
 ### Step 5: Check Default Encryption
 1. Stay in the **Properties** tab.
@@ -84,7 +84,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 
 **Screenshot: Default Encryption.**
 
-<img width="747" height="380" alt="Default Encryption" src="https://github.com/user-attachments/assets/21f10eb7-466f-4697-83fc-058eb8d899b5" />
+<img width="1535" height="779" alt="image" src="https://github.com/user-attachments/assets/c871be88-31e1-497a-8adf-28df790f97fc" />
 
 ### Step 6: Check Bucket Policy
 1. Select **Permissions**.
@@ -99,7 +99,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 
 **Screenshot: Bucket Policy section.**
 
-<img width="749" height="380" alt="Bucket Policy section" src="https://github.com/user-attachments/assets/280ad0c9-b657-4130-a94f-cfcc4724809d" />
+<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/35d6be05-3fad-4bdf-8383-9c309c365b43" />
 
 ### Step 7: Check Object Ownership and ACL
 1. In **Permissions**, locate **Object Ownership**.
@@ -113,8 +113,8 @@ This means:
 * Access is controlled using policies.
 
 **Screenshot: Object Ownership.**
+<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/35d6be05-3fad-4bdf-8383-9c309c365b43" />
 
-<img width="749" height="245" alt="Object Ownership" src="https://github.com/user-attachments/assets/d6e93bec-ebc2-4906-aba1-88e75a5480de" />
 
 ### Step 8: Check Server Access Logging
 1. Go to **Properties**.
@@ -127,7 +127,8 @@ This means:
 
 **Screenshot: Server Access Logging.**
 
-<img width="749" height="383" alt="Server Access Logging" src="https://github.com/user-attachments/assets/f3aac22e-3f8f-4f6c-957c-99938e46cecb" />
+<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/af288a12-717c-4f31-baa2-e2302e2d6106" />
+
 
 ---
 
@@ -137,25 +138,32 @@ This means:
 Students should capture:
 
 **1. S3 Bucket overview**
-<img width="749" height="381" alt="S3 Bucket overview" src="https://github.com/user-attachments/assets/1272530c-78c8-4dc8-b8df-d3654378f239" />
+<img width="1447" height="736" alt="image" src="https://github.com/user-attachments/assets/b9cbd002-69eb-4ef7-8827-603b09093a08" />
+
 
 **2. Block Public Access**
-<img width="749" height="378" alt="Block Public Access" src="https://github.com/user-attachments/assets/44f8ad39-85ab-4e09-b80b-91bce753ccd0" />
+<img width="1456" height="735" alt="image" src="https://github.com/user-attachments/assets/575176fa-42ab-4ebb-bb4a-0530ab0fc47c" />
+
 
 **3. Bucket Versioning**
-<img width="749" height="310" alt="Bucket Versioning" src="https://github.com/user-attachments/assets/2c859c03-5216-4077-93ab-fefbd8457359" />
+<img width="1535" height="780" alt="image" src="https://github.com/user-attachments/assets/6ae729c4-e2d0-450d-b861-abe5c53bb9a5" />
+
 
 **4. Default Encryption**
-<img width="747" height="380" alt="Default Encryption" src="https://github.com/user-attachments/assets/21f10eb7-466f-4697-83fc-058eb8d899b5" />
+<img width="1535" height="779" alt="image" src="https://github.com/user-attachments/assets/c871be88-31e1-497a-8adf-28df790f97fc" />
+
 
 **5. Bucket Policy**
-<img width="749" height="380" alt="Bucket Policy" src="https://github.com/user-attachments/assets/280ad0c9-b657-4130-a94f-cfcc4724809d" />
+<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/35d6be05-3fad-4bdf-8383-9c309c365b43" />
+
+
 
 **6. Object Ownership / ACL**
-<img width="749" height="245" alt="Object Ownership / ACL" src="https://github.com/user-attachments/assets/d6e93bec-ebc2-4906-aba1-88e75a5480de" />
+<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/35d6be05-3fad-4bdf-8383-9c309c365b43" />
+
 
 **7. Server Access Logging**
-<img width="749" height="383" alt="Server Access Logging" src="https://github.com/user-attachments/assets/f3aac22e-3f8f-4f6c-957c-99938e46cecb" />
+<img width="1535" height="782" alt="image" src="https://github.com/user-attachments/assets/af288a12-717c-4f31-baa2-e2302e2d6106" />
 
 ---
 
