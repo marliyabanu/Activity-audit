@@ -53,6 +53,7 @@ To identify storage assets in AWS S3 and Microsoft Azure Blob Storage, identify 
 * **OFF** → Potential public-access risk
 
 **Screenshot: Block Public Access settings.**
+<img width="1447" height="736" alt="image" src="https://github.com/user-attachments/assets/b9cbd002-69eb-4ef7-8827-603b09093a08" />
 
 <img width="749" height="378" alt="Block Public Access settings" src="https://github.com/user-attachments/assets/44f8ad39-85ab-4e09-b80b-91bce753ccd0" />
 
